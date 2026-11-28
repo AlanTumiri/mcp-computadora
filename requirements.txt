@@ -1,0 +1,6 @@
+mcp
+pyautogui
+pillow
+mss
+pyperclip
+pygetwindow
